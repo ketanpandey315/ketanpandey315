@@ -117,7 +117,7 @@ My research interests lie at the intersection of artificial intelligence, deep l
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ketanpandey315&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://ghchart.rshah.org/38BDF8/ketanpandey315" width="100%" alt="GitHub Contribution Calendar"/>
 
 </div>
 
