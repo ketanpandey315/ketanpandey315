@@ -6,7 +6,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142850,100:0077B6&height=220&section=header&text=Ketan%20Pandey&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Researcher%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=M.Tech+Research+Scholar+%40+NIT+Rourkela;Hardware+Security+%26+Trojan+Detection;Artificial+Intelligence+%26+Deep+Learning;Computer+Vision+%26+Blockchain;Building+Intelligent+and+Secure+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Research+Scholar+%40;Artificial+Intelligence+%26+Deep+Learning;Computer+Vision+%26+Blockchain;Building+Intelligent+and+Secure+Systems" alt="Typing SVG" />
 </a>
 
 <br/>
