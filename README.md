@@ -97,13 +97,17 @@ My research interests lie at the intersection of artificial intelligence, deep l
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ketanpandey315&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ketanpandey315&theme=tokyonight" alt="GitHub Statistics"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketanpandey315&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ketanpandey315&theme=tokyonight" alt="Most Used Languages"/>
 
-<br/><br/>
+<br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ketanpandey315&theme=tokyonight&hide_border=true" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ketanpandey315&theme=tokyonight" alt="GitHub Profile Details"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ketanpandey315&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
